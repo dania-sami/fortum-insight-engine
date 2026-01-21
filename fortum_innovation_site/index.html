@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fortum Innovation Prototype 2026 | Dania Sami</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Innovation prototype created by Dania Sami for Fortum Summer Trainee Innovation Analyst role." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <p class="badge">Innovation case study</p>
+        <h1>Fortum Innovation Prototype 2026</h1>
+        <p class="subtitle">
+          A self initiated innovation exploration created by Dania Sami as part of the application to the Summer Trainee role for Innovation Analyst.
+        </p>
+        <div class="meta">
+          <span>Focus area: District heating and emerging energy technologies</span>
+          <span>Location: Stockholm Sweden</span>
+        </div>
+      </div>
+      <div class="profile-card">
+        <p class="profile-title">About the creator</p>
+        <p class="profile-name">Dania Sami</p>
+        <p class="profile-text">
+          MSc student at KTH who also works at KTH with a background in computer engineering. Passionate about innovation, energy transition and practical problem solving.
+        </p>
+        <p class="profile-links">
+          LinkedIn: <a href="https://www.linkedin.com/in/dania-sami-51a829264" target="_blank" rel="noopener noreferrer">View profile</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="overview">
+      <div class="container">
+        <h2>Project overview</h2>
+        <p class="section-intro">
+          This prototype explores how data driven methods and design thinking can support Fortum in strengthening district heating efficiency and in scanning emerging energy technologies.
+        </p>
+        <div class="grid two">
+          <div class="card">
+            <h3>District heating insight engine</h3>
+            <p>
+              Concept for a simple anomaly detection dashboard that highlights unusual patterns in flows, temperatures and pressures in the district heating network and suggests follow up actions.
+            </p>
+            <ul class="pill-list">
+              <li>Network efficiency</li>
+              <li>CO2 intensity reduction</li>
+              <li>Predictive maintenance</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Fortum innovation radar</h3>
+            <p>
+              A compact view of selected emerging technologies with potential impact on Fortum in the coming years, organised by maturity and impact.
+            </p>
+            <ul class="pill-list">
+              <li>Hydrogen and storage</li>
+              <li>Digital twins</li>
+              <li>AI optimisation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="insight-engine">
+      <div class="container">
+        <div class="section-header-inline">
+          <h2>District heating insight engine</h2>
+          <p class="tagline">From raw data to simple, actionable insight</p>
+        </div>
+
+        <div class="grid two">
+          <div>
+            <p>
+              The idea is to add a lightweight intelligence layer on top of existing district heating monitoring. The layer focuses on a small set of signals and surfaces deviations in an intuitive way for operators and analysts.
+            </p>
+            <ul class="list">
+              <li>Flow and return temperatures by zone</li>
+              <li>Pressure and load patterns over time</li>
+              <li>Basic expected value models for each segment</li>
+              <li>Insight cards that describe the situation in plain language</li>
+            </ul>
+            <p>
+              The goal is not to replace existing systems, but to provide a simple and transparent early signal that something in the network might deserve closer attention.
+            </p>
+          </div>
+
+          <div>
+            <div class="dashboard">
+              <div class="dashboard-header">
+                <span>District network snapshot</span>
+                <span class="status-pill status-ok">Overall status: stable</span>
+              </div>
+              <div class="dashboard-grid">
+                <div class="dash-card">
+                  <p class="dash-title">Zone north</p>
+                  <p class="dash-metric"> +3.2°C</p>
+                  <p class="dash-label">Above expected flow temperature</p>
+                  <p class="dash-flag flag-warn">Potential local heat loss</p>
+                </div>
+                <div class="dash-card">
+                  <p class="dash-title">Zone central</p>
+                  <p class="dash-metric"> -1.1 bar</p>
+                  <p class="dash-label">Pressure below typical range</p>
+                  <p class="dash-flag flag-watch">Monitor next 24 hours</p>
+                </div>
+                <div class="dash-card">
+                  <p class="dash-title">Zone south</p>
+                  <p class="dash-metric"> 0.9%</p>
+                  <p class="dash-label">Estimated efficiency gain after last adjustment</p>
+                  <p class="dash-flag flag-ok">No action needed</p>
+                </div>
+              </div>
+              <div class="dashboard-footer">
+                <p class="footer-label">Example early insight</p>
+                <p class="footer-text">
+                  Several mild deviations in flow temperature were observed in zone north during the last week. A short field inspection could confirm if there is insulation damage or a local leak.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3>Simple anomaly logic</h3>
+          <p>
+            The first version can rely on transparent rule based thresholds that can later be replaced or supported by machine learning models.
+          </p>
+          <pre class="code-block"><code>if abs(flow_temperature - expected_flow_temperature) greater than threshold
+  or abs(pressure - expected_pressure) greater than threshold
+  or return_temperature consistently high in a zone
+  then flag anomaly and create an insight card</code></pre>
+          <p class="note">
+            The emphasis is on clarity and explainability so that operators trust the signal and can connect it to their practical experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="innovation-radar">
+      <div class="container">
+        <div class="section-header-inline">
+          <h2>Fortum innovation radar</h2>
+          <p class="tagline">Selected technologies and themes for the coming years</p>
+        </div>
+
+        <p class="section-intro">
+          The innovation radar below is not a complete view of the landscape. The aim is to illustrate how an Innovation Analyst can collect signals, cluster them and translate them into concrete themes for Fortum.
+        </p>
+
+        <div class="radar-legend">
+          <span class="legend-item impact-high">High potential impact</span>
+          <span class="legend-item impact-medium">Medium potential impact</span>
+          <span class="legend-item impact-explore">Explore and monitor</span>
+        </div>
+
+        <div class="grid three radar-grid">
+          <article class="card radar-card" data-category="impact-high">
+            <h3>AI supported optimisation of power and heat</h3>
+            <p class="label-pill">Impact: high</p>
+            <p class="radar-text">
+              Use AI to optimise production, load balancing and network efficiency in near real time. Can connect directly to the district heating insight engine concept.
+            </p>
+          </article>
+
+          <article class="card radar-card" data-category="impact-high">
+            <h3>Long duration energy storage</h3>
+            <p class="label-pill">Impact: high</p>
+            <p class="radar-text">
+              Technologies that allow storage from hours to days enable better use of low carbon generation and smoother integration of variable renewables.
+            </p>
+          </article>
+
+          <article class="card radar-card" data-category="impact-high">
+            <h3>Digital twins of critical assets</h3>
+            <p class="label-pill">Impact: high</p>
+            <p class="radar-text">
+              Virtual representations of plants and networks can support scenario testing, maintenance planning and faster experimentation.
+            </p>
+          </article>
+
+          <article class="card radar-card" data-category="impact-medium">
+            <h3>Hydrogen in industrial processes</h3>
+            <p class="label-pill">Impact: medium</p>
+            <p class="radar-text">
+              Green hydrogen can help decarbonise specific industrial customers and open new partnership models for Fortum.
+            </p>
+          </article>
+
+          <article class="card radar-card" data-category="impact-medium">
+            <h3>Electrification of heat</h3>
+            <p class="label-pill">Impact: medium</p>
+            <p class="radar-text">
+              High efficiency heat pumps and hybrid systems can complement district heating and require new customer offerings.
+            </p>
+          </article>
+
+          <article class="card radar-card" data-category="impact-explore">
+            <h3>Carbon removal and utilisation</h3>
+            <p class="label-pill">Explore</p>
+            <p class="radar-text">
+              Bioenergy with carbon capture and storage and utilisation could shift the role of some assets toward net negative emissions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="process">
+      <div class="container">
+        <h2>My approach as an Innovation Analyst</h2>
+        <p class="section-intro">
+          This prototype was created independently to show how I think, learn and work. The same structured but practical mindset is what I would bring to the team at Fortum.
+        </p>
+
+        <div class="timeline">
+          <div class="timeline-step">
+            <div class="timeline-badge">1</div>
+            <div class="timeline-content">
+              <h3>Understand the context</h3>
+              <p>
+                Start from Fortum public material, annual reports and strategy to understand the role of district heating and key themes in the energy transition.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-badge">2</div>
+            <div class="timeline-content">
+              <h3>Frame the challenge</h3>
+              <p>
+                Translate broad goals such as decarbonisation and reliability into concrete questions where a trainee can realistically add value in a few months.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-badge">3</div>
+            <div class="timeline-content">
+              <h3>Collect and structure insights</h3>
+              <p>
+                Combine literature, benchmarks and internal knowledge, then filter for what is most relevant for Fortum customers and operations.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-badge">4</div>
+            <div class="timeline-content">
+              <h3>Prototype and test</h3>
+              <p>
+                Build simple dashboards, canvases or concept descriptions that can be tested with stakeholders and refined based on feedback.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-badge">5</div>
+            <div class="timeline-content">
+              <h3>Translate to action</h3>
+              <p>
+                Summarise findings in a way that supports decision making, including next steps, quick wins and open questions for further exploration.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <h3>How this connects to the Summer Trainee role</h3>
+          <p>
+            The work here reflects the tasks described in the position, from research and analysis to ideation and collaboration. My ambition is to contribute as quickly as possible and to keep learning from experienced colleagues in the innovation team.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Fortum Innovation Prototype 2026 created by Dania Sami as part of the application for the Summer Trainee Innovation Analyst role.</p>
+      <p>If you are viewing this as part of the recruitment process I would be happy to walk through the thinking in a short meeting.</p>
+    </div>
+  </footer>
+</body>
+</html>
